@@ -1,6 +1,6 @@
-# Saharat (Lik) — Portfolio
+# Saharat Yokthuan
 
-เว็บพอร์ตโฟลิโอหน้าเดียวของ Saharat (Lik)
+เว็บพอร์ตโฟลิโอหน้าเดียวของ Saharat Yokthuan
 
 One-page personal portfolio site.
 
