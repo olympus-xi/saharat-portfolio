@@ -15,6 +15,8 @@ One-page personal portfolio site.
 
 ทุกครั้งที่ push หรือบันทึกขึ้น `main` ระบบ Vercel จะอัปเดตเว็บให้อัตโนมัติ
 
+เชื่อมกับโปรเจกต์ Vercel แล้ว — แก้ไฟล์แล้วบันทึกขึ้น `main` ได้เลย
+
 เว็บจริง: https://saharat-portfolio-saharatyokthuan-4479.vercel.app/
 
 ไม่ต้องมีขั้นตอน build — เป็นไฟล์ HTML และ CSS ล้วน
