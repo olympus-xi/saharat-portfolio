@@ -248,7 +248,7 @@ a:hover {
 
 .hero-banner {
   margin: 0 0 28px;
-  min-height: 2.6em;
+  min-height: 3.2em;
   text-align: center;
   color: var(--accent-2);
   font-weight: 500;
@@ -257,7 +257,10 @@ a:hover {
 }
 
 .typing-line {
-  display: inline;
+  display: inline-block;
+  width: min(100%, 22em);
+  min-height: 1.55em;
+  text-align: left;
 }
 
 .typing-caret {
@@ -547,6 +550,9 @@ a:hover {
 }
 
 .project-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   margin-top: auto;
   align-self: flex-start;
   font-weight: 600;
