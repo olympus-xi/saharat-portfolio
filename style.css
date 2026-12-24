@@ -608,19 +608,23 @@ a:hover {
 }
 
 .contact-icons {
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  flex-wrap: wrap;
-  gap: 28px 48px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: center;
+  gap: 22px 12px;
 }
 
 .contact-btn {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
-  min-width: 92px;
+  justify-content: flex-start;
+  gap: 10px;
+  width: 100%;
+  max-width: 120px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 4px 2px;
   color: var(--text);
   text-decoration: none;
 }
@@ -666,6 +670,34 @@ a:hover {
 .contact-line svg {
   width: 40px;
   height: 40px;
+}
+
+.contact-github .contact-btn-face {
+  background: #24292f;
+  border: 1px solid var(--line);
+}
+
+.contact-x .contact-btn-face {
+  background: #111111;
+  border: 1px solid var(--line);
+}
+
+.contact-telegram .contact-btn-face {
+  background: #26a5e4;
+}
+
+.contact-facebook .contact-btn-face {
+  background: #1877f2;
+}
+
+.contact-linkedin .contact-btn-face {
+  background: #0a66c2;
+}
+
+.contact-x svg,
+.contact-telegram svg {
+  width: 32px;
+  height: 32px;
 }
 
 .contact-btn:hover .contact-btn-face,
@@ -728,10 +760,6 @@ a:hover {
     grid-template-columns: 1fr;
   }
 
-  .contact-icons {
-    gap: 22px 28px;
-  }
-
   .contact-btn-face {
     width: 68px;
     height: 68px;
@@ -776,6 +804,22 @@ a:hover {
 
   html {
     scroll-padding-top: 118px;
+  }
+}
+
+@media (min-width: 521px) {
+  .contact-icons {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 26px 18px;
+  }
+}
+
+@media (min-width: 881px) {
+  .contact-icons {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px 24px;
+    max-width: 720px;
+    margin-inline: auto;
   }
 }
 
